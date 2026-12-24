@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.jpg", "query": "?view=arena&botA=taktik-v2&botB=sprint&seed=4201&step=17" },
+  { "name": "2-replay.jpg", "query": "?view=replay&botA=taktik-v2&botB=sprint&seed=4201&step=43" },
+  { "name": "3-leaderboard.jpg", "query": "?view=leaderboard&seed=4201" },
+  { "name": "4-compare.jpg", "query": "?view=compare&botX=taktik-v1&botY=taktik-v2&seed=4201" }
+]

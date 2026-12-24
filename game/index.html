@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BotArena Duel Studio — Deterministic Sealed-Bid Bot Arena</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="appShell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">BA</span>
+        <div>
+          <div class="brand-title">BotArena <span>Duel Studio</span></div>
+          <div class="brand-sub">Sealed-Bid Delivery Orders · 30 Orders × 2 Swapped Legs · 24 Cap · Cost 3/unit</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="BotArena Screens">
+        <button class="nav-tab active" data-view="arena">1. Live Arena</button>
+        <button class="nav-tab" data-view="replay">2. Replay</button>
+        <button class="nav-tab" data-view="leaderboard">3. Leaderboard</button>
+        <button class="nav-tab" data-view="compare">4. Version Compare</button>
+        <button class="nav-tab" data-view="developer">5. Developer &amp; JSON</button>
+      </nav>
+    </header>
+
+    <main id="screenRoot" class="screen-root"></main>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
